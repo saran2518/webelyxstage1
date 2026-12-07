@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. WHAT INFORMATION DO WE COLLEC
 
 const PrivacyPolicy = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="November 18, 2026" />
+    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 7, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">

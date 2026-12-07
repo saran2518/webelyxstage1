@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. Purpose and scope"}, {"id": "
 
 const CommunityGuidelines = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Community" title="Community Guidelines" updated="November 18, 2026" />
+    <LegalDocHero eyebrow="Legal · Community" title="Community Guidelines" updated="December 7, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <LegalContents items={contents} />
