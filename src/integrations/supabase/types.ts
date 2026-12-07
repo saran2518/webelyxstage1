@@ -23,6 +23,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           age: number
           created_at?: string
