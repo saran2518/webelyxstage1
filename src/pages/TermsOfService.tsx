@@ -166,6 +166,7 @@ const TermsOfService = () => (
             </LI>
           </UL>
           <P>Elyxer has zero tolerance for objectionable content and abusive users. Breaking these rules may lead to immediate removal of content, suspension or termination of your account, and, where the law requires, a report to the authorities. We will remind you of these rules at least once every three months.</P>
+          <P><strong>Elyxer has zero tolerance for child sexual abuse and exploitation (CSAE).</strong> Any account found engaging in, facilitating or sharing such content will be permanently banned, and we report child sexual abuse material to the appropriate authorities as required by law.</P>
           <P>We may remove content, restrict features, suspend or terminate access, preserve relevant evidence, or report conduct to the appropriate authorities where required or permitted by law.</P>
           <P>We may take immediate protective action where we reasonably believe there is a serious safety risk. These measures do not limit any rights or remedies available under applicable law.</P>
         </DocSection>

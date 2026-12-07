@@ -24,6 +24,7 @@ const CommunityGuidelines = () => (
           </UL>
         </DocSection>
         <DocSection id="section-3" title={"3. Child safety: no images or information about children"}>
+          <P><strong>Elyxer has zero tolerance for child sexual abuse and exploitation (CSAE).</strong> Any account found engaging in, facilitating or sharing such content will be permanently banned, and we report child sexual abuse material to the appropriate authorities as required by law.</P>
           <P><strong>Do not upload, post, send or display a photo or video in which a child appears, including a child appearing alongside you.</strong> This applies to profile photos, Moments, messages, virtual sessions and any other Elyxer feature.</P>
           <P>This prohibition includes:</P>
           <UL>
