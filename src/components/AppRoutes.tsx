@@ -16,6 +16,7 @@ import CookiePolicy from "../pages/CookiePolicy";
 import CommunityGuidelines from "../pages/CommunityGuidelines";
 import EndUserLicenceAgreement from "../pages/EndUserLicenceAgreement";
 import Disclaimer from "../pages/Disclaimer";
+import ChildSafety from "../pages/ChildSafety";
 import NotFound from "../pages/NotFound";
 
 export default function AppRoutes() {
@@ -44,6 +45,7 @@ export default function AppRoutes() {
           <Route path="/community-guidelines" element={<CommunityGuidelines />} />
           <Route path="/eula" element={<EndUserLicenceAgreement />} />
           <Route path="/disclaimer" element={<Disclaimer />} />
+          <Route path="/child-safety" element={<ChildSafety />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
   );

@@ -148,6 +148,13 @@ const HelpFAQ = () => (
                 </AccordionItem>
               ))}
             </Accordion>
+            {section.category === "Safety" && (
+              <p className="mt-4 font-sans text-sm text-muted-foreground">
+                <Link to="/child-safety" className="text-primary underline underline-offset-4 decoration-1 hover:opacity-75 transition-opacity">
+                  Our Child Safety Standards
+                </Link>
+              </p>
+            )}
           </div>
         ))}
 

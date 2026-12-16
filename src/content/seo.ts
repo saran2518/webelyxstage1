@@ -69,5 +69,9 @@ export const seoPages: Record<string, { title: string; description: string }> = 
   "/disclaimer": {
     "title": "Disclaimer | Elyxer",
     "description": "Read the Elyxer Disclaimer covering user conduct, personal safety, third-party services, AI-assisted features, service availability and protected legal rights."
+  },
+  "/child-safety": {
+    "title": "Child Safety Standards | Elyxer",
+    "description": "Read the Elyxer Child Safety Standards: our zero tolerance for child sexual abuse and exploitation, how to report a concern and how we respond to every report."
   }
 };

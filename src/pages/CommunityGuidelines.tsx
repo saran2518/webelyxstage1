@@ -2,16 +2,16 @@ import Layout from "@/components/Layout";
 import { LegalTable } from "@/components/legal/LegalPrimitives";
 import { LegalDocHero, LegalContents, DocSection, P, UL, OL, LI, A, H3 } from "@/components/legal/LegalDoc";
 
-const contents = [{"id": "section-1", "title": "1. Purpose and scope"}, {"id": "section-2", "title": "2. Adults only and authentic profiles"}, {"id": "section-3", "title": "3. Child safety: no images or information about children"}, {"id": "section-4", "title": "4. Respect, boundaries and consent"}, {"id": "section-5", "title": "5. Sexual content and exploitation"}, {"id": "section-6", "title": "6. Scams and prohibited commercial activity"}, {"id": "section-7", "title": "7. Privacy and sharing"}, {"id": "section-8", "title": "8. Moments and virtual sessions"}, {"id": "section-9", "title": "9. AI-assisted features and search"}, {"id": "section-10", "title": "10. Platform integrity and lawful use"}, {"id": "section-11", "title": "11. Reporting and enforcement"}, {"id": "section-12", "title": "12. Safety and contact"}];
+const contents = [{"id": "section-1", "title": "1. Purpose and scope"}, {"id": "section-2", "title": "2. Adults only and authentic profiles"}, {"id": "section-3", "title": "3. Child safety: no images or information about children"}, {"id": "section-4", "title": "4. Respect, boundaries and consent"}, {"id": "section-5", "title": "5. Sexual content and exploitation"}, {"id": "section-6", "title": "6. Scams and prohibited commercial activity"}, {"id": "section-7", "title": "7. Privacy and sharing"}, {"id": "section-8", "title": "8. Moments and virtual sessions"}, {"id": "section-9", "title": "9. Elyxer AI and search"}, {"id": "section-10", "title": "10. Platform integrity and lawful use"}, {"id": "section-11", "title": "11. Reporting and enforcement"}, {"id": "section-12", "title": "12. Safety and contact"}];
 
 const CommunityGuidelines = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Community" title="Community Guidelines" updated="December 7, 2026" />
+    <LegalDocHero eyebrow="Legal · Community" title="Community Guidelines" updated="December 16, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <LegalContents items={contents} />
         <DocSection id="section-1" title={"1. Purpose and scope"}>
-          <P>Elyxer is an adults-only dating and social connection service. These Guidelines apply to all activity on Elyxer, including profiles, photos, Moments, Vibes, Invites, messages, virtual sessions and AI-assisted features.</P>
+          <P>Elyxer is an adults-only dating and social connection service. These Guidelines apply to all activity on Elyxer, including profiles, photos, Moments, Vibes, Invites, messages, virtual sessions and Elyxer AI.</P>
           <P>Be truthful, respect boundaries and report harm. A connection, payment, Vibe, Invite or accepted date does not entitle anyone to another person’s attention, information or consent.</P>
         </DocSection>
         <DocSection id="section-2" title={"2. Adults only and authentic profiles"}>
@@ -59,8 +59,8 @@ const CommunityGuidelines = () => (
           <P>Share only content you have the right to use. Do not post scams, infringement, threats, dangerous challenges, encouragement of self-harm, explicit material or deliberately deceptive content likely to harm others.</P>
           <P>Do not add a third party to a private virtual session without the other participant’s agreement. Do not use a session to intimidate someone, expose them to explicit conduct or continue after consent is withdrawn.</P>
         </DocSection>
-        <DocSection id="section-9" title={"9. AI-assisted features and search"}>
-          <P>When using AI assistance to write your profile, use your own information. Do not enter another person’s private details, sensitive information, identification documents, contact details or prohibited content. Do not ask AI to invent a persona, credentials or events. Review AI-generated text before publishing it.</P>
+        <DocSection id="section-9" title={"9. Elyxer AI and search"}>
+          <P>When Elyxer AI shapes your profile, use your own information. Do not enter another person’s private details, sensitive information, identification documents, contact details or prohibited content. Do not ask Elyxer AI to invent a persona, credentials or events. Review your profile and edit it in your own words where needed.</P>
           <P>Do not use search to look up people by name, number or contact details; seek sexual, violent, drug-related or exploitative content; or uncover private sensitive information. Do not evade safeguards through coded terms, spelling changes, prompt injection or repeated requests. Search results are not verified assessments of a person’s character, safety or compatibility and do not reveal hidden information.</P>
         </DocSection>
         <DocSection id="section-10" title={"10. Platform integrity and lawful use"}>

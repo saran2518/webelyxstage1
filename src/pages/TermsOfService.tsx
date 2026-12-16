@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. OUR SERVICES"}, {"id": "secti
 
 const TermsOfService = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 7, 2026" />
+    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 16, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <LegalContents items={contents} />
@@ -88,6 +88,10 @@ const TermsOfService = () => (
           <H3>Virtual Sessions</H3>
           <P>Both participants must agree to join a virtual session, and either participant may leave at any time. Joining does not mean you consent to sexual conduct, recording, disclosure or an in-person meeting.</P>
           <P>Recording or capturing a virtual session is prohibited, except where applicable law permits limited evidence preservation or reporting. Elyxer does not routinely record virtual sessions and cannot guarantee that another participant will follow these rules.</P>
+          <H3>Elyxer AI</H3>
+          <P>Elyxer AI is the artificial intelligence in Elyxer that shapes your profile from what you write and curates members who align with what you search for. Profiles on Elyxer are created with Elyxer AI. By creating your profile, or by running a search with a description, you ask Elyxer AI to process the text you enter, as described in our Privacy Policy.</P>
+          <P>Your profile stays yours. Elyxer AI shapes your own words. You are responsible for your profile as it appears, including anything Elyxer AI shaped, so review it and edit it in your own words if anything is not accurate.</P>
+          <P>AI-shaped text can be imperfect, and search results are suggestions only, as set out in Section 7 of our Disclaimer. Follow Section 9 of our Community Guidelines when you use Elyxer AI, and do not use it to create content that breaks <A href="#section-6">Section 6</A> of these Legal Terms. If Elyxer AI produces something offensive or inaccurate, report it in the app with Report a concern or contact <A href="mailto:support@elyxer.co">support@elyxer.co</A>. We may improve, change, limit or withdraw Elyxer AI at any time under <A href="#section-16">Section 16</A>.</P>
         </DocSection>
         <DocSection id="section-5" title={"5. SUBSCRIPTIONS, CANCELLATIONS AND REFUNDS"}>
           <H3>Plans and pricing</H3>

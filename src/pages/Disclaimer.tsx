@@ -2,11 +2,11 @@ import Layout from "@/components/Layout";
 import { LegalTable } from "@/components/legal/LegalPrimitives";
 import { LegalDocHero, LegalContents, DocSection, P, UL, OL, LI, A, H3 } from "@/components/legal/LegalDoc";
 
-const contents = [{"id": "section-1", "title": "1. No Guarantee of Connections or User Conduct"}, {"id": "section-2", "title": "2. Personal Safety and Emergency Situations"}, {"id": "section-3", "title": "3. User Content and Opinions"}, {"id": "section-4", "title": "4. Testimonials and Success Stories"}, {"id": "section-5", "title": "5. External Links and Third-Party Services"}, {"id": "section-6", "title": "6. Features, Availability and Changes"}, {"id": "section-7", "title": "7. AI-Assisted Features, Selfie Badge and Screening"}, {"id": "section-8", "title": "8. No Professional Advice"}, {"id": "section-9", "title": "9. Limitation and Preservation of Legal Rights"}, {"id": "section-10", "title": "10. Contact"}];
+const contents = [{"id": "section-1", "title": "1. No Guarantee of Connections or User Conduct"}, {"id": "section-2", "title": "2. Personal Safety and Emergency Situations"}, {"id": "section-3", "title": "3. User Content and Opinions"}, {"id": "section-4", "title": "4. Testimonials and Success Stories"}, {"id": "section-5", "title": "5. External Links and Third-Party Services"}, {"id": "section-6", "title": "6. Features, Availability and Changes"}, {"id": "section-7", "title": "7. Elyxer AI, Selfie Badge and Screening"}, {"id": "section-8", "title": "8. No Professional Advice"}, {"id": "section-9", "title": "9. Limitation and Preservation of Legal Rights"}, {"id": "section-10", "title": "10. Contact"}];
 
 const Disclaimer = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Disclaimer" title="Disclaimer" updated="November 18, 2026" />
+    <LegalDocHero eyebrow="Legal · Disclaimer" title="Disclaimer" updated="December 16, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -32,8 +32,8 @@ const Disclaimer = () => (
         <DocSection id="section-6" title={"6. Features, Availability and Changes"}>
           <P>We may add, change, suspend or discontinue features, content or parts of the Services. We do not guarantee that the Services will be uninterrupted, error-free, secure or available at all times, or that any feature will remain available. Any feature descriptions or illustrations are informational and do not guarantee a particular outcome or level of performance.</P>
         </DocSection>
-        <DocSection id="section-7" title={"7. AI-Assisted Features, Selfie Badge and Screening"}>
-          <P>AI-assisted profile writing and search can produce inaccurate or incomplete results; review any AI-generated text before publishing it. Search results and relevance indicators are not assessments of a person’s character, safety or compatibility. The Selfie Badge shows only that a selfie was taken in the app; it does not verify identity, age or safety. Automated photo screening and moderation reduce risk but cannot detect every prohibited image or harmful user.</P>
+        <DocSection id="section-7" title={"7. Elyxer AI, Selfie Badge and Screening"}>
+          <P>Profile writing and search with Elyxer AI can produce inaccurate or incomplete results; review your profile and edit it in your own words where needed. Search results and relevance indicators are not assessments of a person’s character, safety or compatibility. The Selfie Badge shows only that a selfie was taken in the app; it does not verify identity, age or safety. Automated photo screening and moderation reduce risk but cannot detect every prohibited image or harmful user.</P>
         </DocSection>
         <DocSection id="section-8" title={"8. No Professional Advice"}>
           <P>Information made available through Elyxer is for general informational purposes and is not legal, medical, psychological, financial or other professional advice. You should seek advice from a suitably qualified professional where appropriate and should not rely on content within the Services as a substitute for such advice.</P>
