@@ -16,7 +16,7 @@ const CommunityGuidelines = () => (
         </DocSection>
         <DocSection id="section-2" title={"2. Adults only and authentic profiles"}>
           <UL>
-            <LI>You must be at least 18 years old to use Elyxer. Parental or guardian permission does not create an exception.</LI>
+            <LI>You must be at least 18 years old to use Elyxer. Parental or guardian permission does not create an exception. Age is counted by today’s date in India (IST). Anyone who gives a date of birth under 18 is blocked permanently, and this block cannot be appealed. Members under 18 are never shown in Discover or search.</LI>
             <LI>Use your own account and current, genuine photos. Do not falsify your age, impersonate another person, use stolen photos, or misrepresent your identity, qualifications or experiences.</LI>
             <LI>Do not let a minor use your account, arrange dating access for a minor, or involve a minor in a virtual date.</LI>
             <LI>Do not use AI-generated people, deceptive face alterations or another person’s image to misrepresent yourself. Ordinary, non-deceptive photo adjustments are permitted.</LI>
@@ -69,11 +69,18 @@ const CommunityGuidelines = () => (
           <P>You must not use Elyxer to publish or share content that is unlawful, infringes another person’s rights, impersonates another person, harms children, violates privacy, promotes violence or otherwise violates applicable law, including the Information Technology Act, 2000 and applicable rules.</P>
         </DocSection>
         <DocSection id="section-11" title={"11. Reporting and enforcement"}>
-          <P>Elyxer has zero tolerance for objectionable content and abusive users. Breaking these guidelines may lead to immediate removal of content and suspension or permanent ban of the account.</P>
-          <P>Use the in-app Report or Block tools where available, or email <strong><A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A></strong> with the account or content reference and a description. You do not need to contact the reported user first. Good-faith reports are welcome; knowingly fabricated or malicious reports may result in action.</P>
+          <P>Elyxer has zero tolerance for objectionable content and abusive users. Breaking these guidelines may lead to immediate removal of content, a strike or a permanent ban of the account.</P>
+          <P>Use the in-app Report or Block tools where available, or email <strong><A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A></strong> with the account or content reference and a description. You do not need to contact the reported user first. Good-faith reports are welcome.</P>
+          <P>You can make up to 3 safety reports a day and 5 in any 7 days. Going over these limits puts your own account under review. A report found to be false or made in retaliation counts as a strike against you. Whatever these limits, you can always email <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A> about a child safety concern or a serious safety risk.</P>
           <P>When you report a conversation or account, Elyxer’s trust and safety team may review the reported conversation, including both participants’ messages, along with related account records. We also review conversations where we suspect illegal activity or a serious safety risk, or where the law requires it. See our Privacy Policy for details.</P>
-          <P>Depending on the circumstances, Elyxer may remove content, warn a user, restrict features, suspend or terminate access, preserve relevant evidence, or make a legally required report. Reports of serious harm, such as child-safety concerns, threats, sexual exploitation or scams, may lead to automatic suspension as soon as the report is received, followed by moderator review.</P>
-          <P>We assess reports and available evidence and use human review as appropriate. We normally notify affected users of enforcement action and available review, unless law, safety or an investigation requires limits. You may request review at <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>, preferably within 30 days. A review request does not require Elyxer to restore access while a safety risk remains and does not limit any statutory remedy.</P>
+          <P>A reported account may be placed under review. While an account is under review, the member can still use the app but cannot take actions that reach other members, and their chats are paused. A review ends in one of three outcomes:</P>
+          <UL>
+            <LI><strong>Release:</strong> the account is active again.</LI>
+            <LI><strong>Strike:</strong> a recorded warning. A later breach can lead to a ban.</LI>
+            <LI><strong>Ban:</strong> the account is removed permanently.</LI>
+          </UL>
+          <P>There are no temporary suspensions. Reports that a member may be under 18 are treated as urgent and go straight to the Grievance Officer. We may also remove content, preserve relevant evidence, or make a legally required report.</P>
+          <P>We assess reports and available evidence and use human review as appropriate. We normally notify affected users of enforcement action and available review, unless law, safety or an investigation requires limits. You can appeal a ban by writing to the Grievance Officer at <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>, preferably within 30 days. An appeal does not require Elyxer to restore access while a safety risk remains and does not limit any statutory remedy.</P>
         </DocSection>
         <DocSection id="section-12" title={"12. Safety and contact"}>
           <P>For immediate danger in India, call <strong>112</strong>. You may also report criminal concerns to the appropriate police authority or at <A href="https://cybercrime.gov.in/" ext>https://cybercrime.gov.in/</A>. You do not need to wait for Elyxer to respond.</P>
