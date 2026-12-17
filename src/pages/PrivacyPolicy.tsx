@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. WHAT INFORMATION DO WE COLLEC
 
 const PrivacyPolicy = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 16, 2026" />
+    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 17, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -166,7 +166,7 @@ const PrivacyPolicy = () => (
             <LI><strong>Pause:</strong> Pausing hides your profile from discovery while retaining your account. You may return by reactivating it. A pause does not trigger account deletion or guarantee indefinite retention of every record.</LI>
             <LI><strong>Account deletion:</strong> After we authenticate and accept your request, we disable public profile and discovery access and begin deleting information that is no longer needed for a lawful purpose. Some records may remain in restricted storage for the periods described above. Deletion is irreversible once completed.</LI>
           </UL>
-          <P>To pause your profile, go to <strong>Settings {'>'} Profile & Presence {'>'} Pause Profile</strong>. To delete your account, go to <strong>Settings {'>'} Data and Privacy {'>'} Delete account</strong>. If you no longer have the app, write to the Grievance Officer at <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>. After checking the request, the Grievance Officer deletes the account, just as if you had done it in the app.</P>
+          <P>To pause your profile, go to <strong>Settings {'>'} Profile & Presence {'>'} Pause Profile</strong>. To delete your account, go to <strong>Settings {'>'} Data and Privacy {'>'} Delete account</strong>. If you no longer have the app, email <A href="mailto:support@elyxer.co">support@elyxer.co</A>. After checking the request, we delete the account, just as if you had done it in the app.</P>
         </DocSection>
         <DocSection id="section-9" title={"9. HOW DO WE KEEP YOUR INFORMATION SAFE?"}>
           <P><strong>In Short:</strong> <em>We aim to protect your personal information through a system of organisational and</em> <em>technical security measures.</em></P>
@@ -198,7 +198,7 @@ const PrivacyPolicy = () => (
           <P>Withdrawal does not affect the lawfulness of processing carried out before withdrawal. It also does not prevent processing that is permitted or required on another lawful basis, where applicable law allows it. If withdrawal means we can no longer provide a feature or the Services, we will explain the relevant consequence where required.</P>
           <P>For Elyxer AI, you can stop at any time by not using it. You can also edit your profile, delete your account, or contact us at <A href="mailto:support@elyxer.co">support@elyxer.co</A> to ask us to delete content it created.</P>
           <H3>Requesting account deletion</H3>
-          <P>You may request deletion of your Elyxer account through <strong>Settings {'>'} Data and Privacy {'>'} Delete account</strong> or, if you no longer have the app, by writing to the Grievance Officer at <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>. You can request a copy of your data through <strong>Settings {'>'} Data and Privacy {'>'} Request your data</strong>. We will authenticate and review your request and, once accepted, disable public profile and discovery access and begin deleting information that we no longer need for a lawful purpose.</P>
+          <P>You may request deletion of your Elyxer account through <strong>Settings {'>'} Data and Privacy {'>'} Delete account</strong> or, if you no longer have the app, by emailing <A href="mailto:support@elyxer.co">support@elyxer.co</A>. You can request a copy of your data through <strong>Settings {'>'} Data and Privacy {'>'} Request your data</strong>. We will authenticate and review your request and, once accepted, disable public profile and discovery access and begin deleting information that we no longer need for a lawful purpose.</P>
           <P>We may retain certain information where required or permitted by law, including for legal compliance, security, fraud prevention, investigations or the establishment, exercise or defence of legal claims. Any retained information will be handled in accordance with the retention provisions of this Privacy Policy.</P>
           <H3>Marketing and promotional communications</H3>
           <P>You may opt out of marketing and promotional emails by using the unsubscribe link in the message or contacting <A href="mailto:support@elyxer.co">support@elyxer.co</A>. You may also use any marketing preferences or controls available in the Services.</P>
@@ -224,7 +224,7 @@ const PrivacyPolicy = () => (
         <DocSection id="section-15" title={"15. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?"}>
           <P>Subject to applicable Indian law and the commencement of the relevant provisions of the Digital Personal Data Protection Act, 2023, you may have the right to request access to your personal information and information about how it is processed, request correction or completion of inaccurate or incomplete information, request erasure of personal information, and withdraw consent where processing is based on consent.</P>
           <P>These rights may be subject to legal exceptions and limitations, including where we are required or permitted to retain information. Withdrawing consent does not affect the lawfulness of processing carried out before withdrawal or processing permitted on another lawful basis.</P>
-          <P>To make a request to access, correct, update or delete your personal information, or to withdraw consent, contact us at <A href="mailto:support@elyxer.co">support@elyxer.co</A>. To delete your account when you no longer have the app, write to <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>. We may ask you to verify your identity before acting on your request and will respond in accordance with applicable law.</P>
+          <P>To make a request to access, correct, update or delete your personal information, or to withdraw consent, contact us at <A href="mailto:support@elyxer.co">support@elyxer.co</A>. We may ask you to verify your identity before acting on your request and will respond in accordance with applicable law.</P>
         </DocSection>
       </div>
     </article>
