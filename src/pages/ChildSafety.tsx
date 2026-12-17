@@ -1,4 +1,5 @@
 import Layout from "@/components/Layout";
+import { Button } from "@/components/ui/button";
 import { LegalDocHero, LegalContents, DocSection, P, UL, LI, A } from "@/components/legal/LegalDoc";
 
 const contents = [
@@ -38,8 +39,11 @@ const ChildSafety = () => (
         <DocSection id="report" title={"How to report a concern"}>
           <P><strong>In the app:</strong> You can report a child safety concern from every place in Elyxer where members can see or contact each other: profiles, Moments, Vibes and Invites, and chats, including Virtual Dates. Tap Report and choose &quot;They may be under 18&quot;, or the reason that fits best. Reports are confidential: the other member is not told who reported them.</P>
           <P><strong>Without the app:</strong> email our Grievance Officer at <A href="mailto:grievance@elyxer.co?subject=Child%20safety">grievance@elyxer.co</A> with the subject &quot;Child safety&quot;. These emails are handled before all others.</P>
-          <P><strong>If a child is in immediate danger, contact the authorities first:</strong></P>
-          <P>Emergency: 112 · Childline: 1098 · Cyber crime helpline: 1930 · <A href="https://cybercrime.gov.in" ext>cybercrime.gov.in</A></P>
+          <div className="child-safety-emergency rounded-lg border-l-4 border-destructive bg-card p-5 sm:p-6 shadow-soft space-y-3 break-words">
+            <style>{`.child-safety-emergency { --card: 0 0% 100%; --destructive: 5 54% 43%; }`}</style>
+            <P><strong>If a child is in immediate danger, contact the authorities first:</strong></P>
+            <P>Emergency: <strong>112</strong> · Childline: <strong>1098</strong> · Cyber crime helpline: <strong>1930</strong> · <A href="https://cybercrime.gov.in" ext>cybercrime.gov.in</A></P>
+          </div>
         </DocSection>
         <DocSection id="what-we-do" title={"What we do when we receive a report"}>
           <UL>
@@ -58,6 +62,13 @@ const ChildSafety = () => (
           <P>Our designated child safety contact can answer questions about these standards and how we enforce them.</P>
           <P>Contact: Sarankumar K, Grievance Officer, ProApex Innovations Private Limited</P>
           <P>Email: <A href="mailto:grievance@elyxer.co?subject=Child%20safety">grievance@elyxer.co</A> (subject &quot;Child safety&quot;)</P>
+          <div className="pt-2">
+            <Button asChild className="btn-glow h-auto rounded-lg px-7 py-3.5 font-sans text-sm font-medium shadow-soft max-w-full whitespace-normal break-words">
+              <a href="mailto:grievance@elyxer.co?subject=Child%20safety">
+                Email grievance@elyxer.co
+              </a>
+            </Button>
+          </div>
         </DocSection>
       </div>
     </article>
