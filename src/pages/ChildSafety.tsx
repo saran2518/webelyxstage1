@@ -48,7 +48,7 @@ const ChildSafety = () => (
         <DocSection id="what-we-do" title={"What we do when we receive a report"}>
           <UL>
             <LI>Our team reviews child safety reports as a priority.</LI>
-            <LI>We hide the profile from you straight away, and in most cases from everyone while we check it.</LI>
+            <LI>When you report a profile, it is hidden from you straight away. Our team takes immediate action against potential threats. Where a report indicates a serious risk, the profile is also hidden from all members while our team reviews it.</LI>
             <LI>We remove material that breaks these standards and permanently ban the account.</LI>
             <LI>We keep the evidence securely, as the law requires, and never share or forward the material.</LI>
             <LI>We report child sexual abuse material and exploitation to Indian law enforcement, including through the National Cyber Crime Reporting Portal (cybercrime.gov.in), as required by the Protection of Children from Sexual Offences (POCSO) Act, 2012.</LI>
