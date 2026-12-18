@@ -29,6 +29,8 @@ import selfieHim from "@/assets/site/selfie-him.png.asset.json";
 import card4SelfieWindowRain from "@/assets/site/card4-selfie-window-rain.png.asset.json";
 import selfieBadgeShield from "@/assets/site/selfie-badge-shield.png.asset.json";
 import appIcon from "@/assets/elyxer-logo.png";
+import appStoreBadge from "@/assets/site/app-store.svg.asset.json";
+import googlePlayBadge from "@/assets/site/google-play.png.asset.json";
 import { siFacebook, siInstagram } from "simple-icons";
 
 export const instagramGlyph = siInstagram.path;
@@ -42,6 +44,10 @@ export type PhotoSlot = { src: string; focus?: string };
 // The three wide home photos are the original uploads, used exactly as
 // supplied (no resize, recompression or conversion) on desktop and mobile.
 export const media = {
+  stores: {
+    apple: appStoreBadge.url,
+    google: googlePlayBadge.url,
+  },
   home: {
     hero: heroWindowHug.url, // home-hero-window-hug.webp (couple hugging by the rain-streaked window) — tablet hero and fallback
     heroWide: heroLaughWide.url, // home-hero-laugh-bw-wide.webp (16:9 black-and-white close-up of the couple laughing, windblown hair, bright sky) — desktop hero from 1200px

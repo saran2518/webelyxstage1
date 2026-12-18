@@ -4,6 +4,9 @@ import { cn } from "@/lib/utils";
 // Paste the Google Play link here when it is ready. While it is empty the
 // button stays visible but inactive, so no button leads to a missing page.
 export const PLAY_STORE_URL = "";
+// Paste the App Store link here when it is ready. While it is empty the
+// footer badge stays visible without a link.
+export const APP_STORE_URL = "";
 
 const EarlyAccessButton = ({ className }: { className?: string }) => {
   const base =

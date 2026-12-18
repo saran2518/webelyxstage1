@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import Wordmark from "@/components/Wordmark";
 import InstagramGlyph from "@/components/InstagramGlyph";
 import FacebookGlyph from "@/components/FacebookGlyph";
+import StoreBadges from "@/components/StoreBadges";
 
 const Footer = () => (
   <footer className="bg-bronze text-bronze-foreground">
@@ -47,6 +48,7 @@ const Footer = () => (
               <InstagramGlyph size={24} />
             </a>
           </div>
+          <StoreBadges />
         </div>
         <nav className="footer-col footer-col-right" aria-label="Legal">
           <h3 className="footer-heading">Legal</h3>
