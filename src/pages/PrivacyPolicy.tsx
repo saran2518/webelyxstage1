@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. WHAT INFORMATION DO WE COLLEC
 
 const PrivacyPolicy = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 17, 2026" />
+    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 18, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -133,7 +133,7 @@ const PrivacyPolicy = () => (
           <P>We do not use these technologies to enable third-party targeted advertising based on your dating profile, messages or sensitive information. Please refer to our Cookie Policy for further details and any available controls.</P>
         </DocSection>
         <DocSection id="section-7" title={"7. DO WE OFFER ARTIFICIAL INTELLIGENCE-BASED PRODUCTS?"}>
-          <P><strong>In Short:</strong> <em>Yes. Elyxer AI shapes your profile from your own words and curates people who align with what you search for. It runs only when you use it.</em></P>
+          <P><strong>In Short:</strong> <em>Yes. Elyxer AI shapes your profile from your own words and curates people who align with what you search for. It runs when you create your profile or search, and in the background when you save changes to your profile, to pick out your interests.</em></P>
           <P>When you create your profile or search with a description, Elyxer AI processes the text you enter and the profile details you choose to share. We use this information only to write your profile text and to find people who align with what you search for. It does not use your messages, photos, contact details, payment information or location. Our AI service provider (see <A href="#section-3">Section 3</A>) carries out this processing in India, and your information is not used to train AI models. Searching with a description is optional, and you can use standard filters for normal discovery instead. You can also edit your profile in your own words at any time, or delete your account.</P>
         </DocSection>
         <DocSection id="section-8" title={"8. HOW LONG DO WE KEEP YOUR INFORMATION?"}>
