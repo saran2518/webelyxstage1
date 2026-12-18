@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. OUR SERVICES"}, {"id": "secti
 
 const TermsOfService = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 17, 2026" />
+    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 19, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <LegalContents items={contents} />
@@ -181,7 +181,7 @@ const TermsOfService = () => (
         </DocSection>
         <DocSection id="section-7" title={"7. REPORTING, MODERATION AND INVESTIGATIONS"}>
           <P>You can report an account, conversation or content using the in-app Report tool or by emailing <strong><A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A></strong>. You can block anyone at any time.</P>
-          <P>By using Elyxer, you agree that when an account, conversation or content is reported, or when we reasonably suspect unlawful activity, a serious safety risk or a breach of these Legal Terms or our Community Guidelines, authorised Elyxer staff may access, review and preserve the relevant messages, shared media, profile information, Moments, Vibes, Invites, session metadata and account records. A report by one participant allows review of the whole reported conversation, including the other participant’s messages. Our Privacy Policy explains this in detail.</P>
+          <P>By using Elyxer, you agree that when an account, conversation or content is reported, or when we reasonably suspect unlawful activity, a serious safety risk or a breach of these Legal Terms or our Community Guidelines, authorised Elyxer staff may access, review and preserve the relevant messages, shared media, profile information, Moments, Vibes, Invites, session metadata and account records. A report by one participant allows review of the whole reported conversation, including the other participant’s messages. Our Privacy Policy explains this in detail. Elyxer AI helps our team review reports; every decision is made by our team.</P>
           <P>A reported account may be placed under review. While an account is under review, the member can still use the app but cannot take actions that reach other members, and their chats are paused. We may also remove content. A review ends in one of three outcomes:</P>
           <UL>
             <LI><strong>Release:</strong> the account is active again.</LI>
