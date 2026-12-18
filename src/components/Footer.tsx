@@ -54,7 +54,7 @@ const Footer = () => (
           <h3 className="footer-heading">Legal</h3>
           <ul className="footer-links">
             <li><Link to="/privacy" className="footer-link">Privacy Policy</Link></li>
-            <li><Link to="/terms" className="footer-link">Terms &amp; Conditions</Link></li>
+            <li><Link to="/terms" className="footer-link">Terms of Service</Link></li>
             <li><Link to="/cookie-policy" className="footer-link">Cookie Policy</Link></li>
             <li><Link to="/community-guidelines" className="footer-link">Community Guidelines</Link></li>
             <li><Link to="/child-safety" className="footer-link">Child Safety</Link></li>
