@@ -164,7 +164,7 @@ const HelpFAQ = () => (
           </h2>
           <div className="space-y-6 font-sans text-base text-muted-foreground leading-relaxed">
             <p>
-              Elyxer is an app by ProApex Innovations Private Limited. You can delete your Elyxer account and its data at any time.
+              Elyxer is an app by PROAPEX INNOVATIONS PRIVATE LIMITED. You can delete your Elyxer account and its data at any time.
             </p>
 
             <h3 className="tracking-[0.01em] text-lg font-display font-normal text-foreground pt-4">
