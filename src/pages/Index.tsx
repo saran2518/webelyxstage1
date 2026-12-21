@@ -251,7 +251,7 @@ const Index = () => {
           <span className="ls-follow-icon" aria-hidden="true">
             <InstagramGlyph size={28} />
           </span>
-          <span className="ls-follow-handle">@elyxer.dating</span>
+          <span className="ls-follow-handle">@elyxer.co</span>
         </a>
       </div>
     </section>

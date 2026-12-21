@@ -146,7 +146,7 @@ const Navbar = () => {
             <a href={social.instagram} target="_blank" rel="noopener noreferrer"
               className="navbar-social navbar-social-on-light flex items-center gap-3 py-2 font-sans text-base font-medium">
               <InstagramGlyph size={20} />
-              <span>Instagram @elyxer.dating</span>
+              <span>Instagram @elyxer.co</span>
             </a>
             <EarlyAccessButton className="mt-2" />
           </div>

@@ -100,6 +100,6 @@ export const media = {
 
 // Social profiles. Single source of truth for every brand link on the site.
 export const social = {
-  instagram: "https://www.instagram.com/elyxer.dating/",
+  instagram: "https://www.instagram.com/elyxer.co",
   facebook: "https://www.facebook.com/profile.php?id=61594659215797",
 };
