@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. WHAT INFORMATION DO WE COLLEC
 
 const PrivacyPolicy = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 20, 2026" />
+    <LegalDocHero eyebrow="Legal · Privacy" title="Privacy Policy" updated="December 24, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -105,6 +105,7 @@ const PrivacyPolicy = () => (
             <LI><strong>Messages and calls.</strong> Elyxer’s messaging and video-call functionality is provided by a specialist service provider, which processes the user identifiers, messages, shared media, participant information, live audio or video, and technical records needed to provide the feature you use. Do not assume that messages are end-to-end encrypted. Elyxer does not routinely record or transcribe calls. If recording or transcription is introduced, Elyxer will provide appropriate notice and obtain any consent required before using it.</LI>
             <LI><strong>Copies outside Elyxer.</strong> Other users may retain screenshots or copies of content outside Elyxer’s control. Deleting your account does not necessarily delete a copy held by another participant or information lawfully preserved for a dispute. We handle in-service visibility and deletion in accordance with this Notice.</LI>
             <LI><strong>Photos sent in chat.</strong> Before a photo is sent in chat, the app removes its location (GPS) and other hidden photo information.</LI>
+            <LI><strong>Information saved on your device.</strong> To make Elyxer faster and more reliable, the app may keep a copy of some information, such as your recent chats and connections, in its private storage on your device. This copy is updated when the app connects and is deleted when you sign out or delete your account.</LI>
             <LI><strong>Device backups.</strong> The app’s data on your phone is excluded from Android cloud backups and from transfers to a new phone.</LI>
           </UL>
         </DocSection>
