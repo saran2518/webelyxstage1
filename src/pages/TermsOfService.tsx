@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. OUR SERVICES"}, {"id": "secti
 
 const TermsOfService = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 19, 2026" />
+    <LegalDocHero eyebrow="Legal · Terms" title="Terms of Service" updated="December 24, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <LegalContents items={contents} />
@@ -141,7 +141,7 @@ const TermsOfService = () => (
           <H3>Plan allowances and credits</H3>
           <P><strong>Plan allowances.</strong> Each plan gives a weekly allowance that refreshes on your billing cycle. Any allowance you do not use expires and does not carry over. Your plan’s weekly allowance is used before any extras you have bought. Your plan’s benefits remain available until the plan’s end date shown in the app, including after you cancel renewal. If you upgrade, the benefits and allowances of the new plan apply from the date of the change, as shown before you confirm.</P>
           <P><strong>Items bought individually.</strong> One-off packs are one-time purchases and do not renew. Vibes packs are sold only to Free members. Items you buy individually carry forward until used, including after a subscription ends. Gold Invites can be sent only on the Infinity plan; any you bought stay on your account and can be used again if you return to Infinity. They are personal, non-transferable and not redeemable for cash, except where a refund or other remedy is due. We will explain when an item is consumed before use.</P>
-          <P><strong>Refunded packs.</strong> If a pack is refunded, only its unused credits are removed. After repeated refunds of packs that were already used (two or more), buying extras may be blocked until Support reviews the account.</P>
+          <P><strong>Refunded packs.</strong> If a pack is refunded, only its unused credits are removed. After repeated refunds of packs that were already used, buying extras may be blocked until Support reviews the account.</P>
           <P>Moments are not sold separately. Account closure or a lawful restriction is separate from subscription cancellation; applicable payment and consumer rights remain protected.</P>
         </DocSection>
         <DocSection id="section-6" title={"6. PROHIBITED ACTIVITIES"}>

@@ -13,7 +13,7 @@ const contents = [
 
 const ChildSafety = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Child Safety" title="Child Safety Standards" updated="December 16, 2026" />
+    <LegalDocHero eyebrow="Legal · Child Safety" title="Child Safety Standards" updated="December 24, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -24,7 +24,7 @@ const ChildSafety = () => (
         <DocSection id="adults-only" title={"Elyxer is for adults only"}>
           <UL>
             <LI>You must be 18 or older to use Elyxer. We check your date of birth when you sign up, in the app and on our servers.</LI>
-            <LI>Members verify their identity with a selfie before they can use the app fully.</LI>
+            <LI>Photos are screened automatically when uploaded, including for images that may show someone under 18.</LI>
             <LI>If we believe an account belongs to someone under 18, we remove it.</LI>
           </UL>
         </DocSection>

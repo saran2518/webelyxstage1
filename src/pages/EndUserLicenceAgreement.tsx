@@ -6,7 +6,7 @@ const contents = [{"id": "section-1", "title": "1. THE APPLICATION"}, {"id": "se
 
 const EndUserLicenceAgreement = () => (
   <Layout>
-    <LegalDocHero eyebrow="Legal · Licence" title="End User Licence Agreement" updated="November 18, 2026" />
+    <LegalDocHero eyebrow="Legal · Licence" title="End User Licence Agreement" updated="December 24, 2026" />
     <article className="pb-20 md:pb-32">
       <div className="container mx-auto px-5 sm:px-6 max-w-3xl">
         <div className="pt-10 md:pt-16 space-y-4 md:space-y-5 font-sans text-sm sm:text-base text-muted-foreground leading-relaxed">
@@ -29,7 +29,7 @@ const EndUserLicenceAgreement = () => (
           <P>2.6 Violations of the obligations mentioned above, as well as the attempt of such infringement, may be subject to prosecution and damages.</P>
           <P>2.7 Licensor reserves the right to modify the terms and conditions of licensing.</P>
           <P>2.8 Nothing in this license should be interpreted to restrict third-party terms. When using the Licensed Application, You must ensure that You comply with applicable third-party terms and conditions.</P>
-          <P>2.9 Elyxer has zero tolerance for objectionable content and abusive users. You must not post objectionable content or abuse other users. We remove such content and suspend or ban users who post it, as described in the Terms of Service and Community Guidelines.</P>
+          <P>2.9 Elyxer has zero tolerance for objectionable content and abusive users. You must not post objectionable content or abuse other users. We remove such content and restrict or ban users who post it, as described in the Terms of Service and Community Guidelines.</P>
         </DocSection>
         <DocSection id="section-3" title={"3. TECHNICAL REQUIREMENTS"}>
           <P>3.1 The licensor attempts to keep the Licensed Application updated so that it complies with modified/new versions of the firmware and new hardware. You are not granted right to claim such an update.</P>
