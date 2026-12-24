@@ -21,7 +21,7 @@ const CookiePolicy = () => (
         <DocSection id="section-2" title={"2. Why we use them"}>
           <UL>
             <LI><strong>Essential:</strong> to keep you signed in, remember your settings, keep accounts secure and recognise devices used by banned accounts.</LI>
-            <LI><strong>App performance and analytics:</strong> to find and fix crashes and errors, and understand how features are used.</LI>
+            <LI><strong>App performance:</strong> to find and fix crashes and errors, and understand how features are used.</LI>
             <LI><strong>Notifications:</strong> to deliver the notifications you allow.</LI>
             <LI><strong>Advertising measurement:</strong> to measure our own advertising, through a pixel on our website and an SDK in the app. On iOS, the advertising identifier is used only with your permission.</LI>
           </UL>
