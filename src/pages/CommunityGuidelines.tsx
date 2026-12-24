@@ -37,6 +37,7 @@ const CommunityGuidelines = () => (
           <P>Child sexual abuse or exploitation is strictly prohibited. Do not groom, sexually solicit, sexualise or exploit anyone under 18; request, create, possess, share or link to child sexual abuse material; or use synthetic, altered or fictional content to evade these rules. Claimed consent, humour or roleplay is not an excuse.</P>
           <P>If you suspect an account belongs to a minor or encounter child-safety concerns, stop contact and report it through the in-app reporting tools or <A href="mailto:grievance@elyxer.co">grievance@elyxer.co</A>. Do not download, forward or redistribute suspected illegal material. Provide the account or content reference and only the information needed to make the report.</P>
           <P>Elyxer may restrict access, preserve relevant evidence securely and make reports to the authorities where required by law.</P>
+          <P>For our full standards and how we handle reports, see our <A href="/child-safety">Child Safety Standards</A>.</P>
         </DocSection>
         <DocSection id="section-4" title={"4. Respect, boundaries and consent"}>
           <P>Do not engage in bullying, threats, stalking, coercion, repeated unwanted contact, hate speech or discriminatory abuse. Do not target people based on caste, religion, ethnicity, nationality, gender, gender identity, sexual orientation, disability or another protected or personal characteristic.</P>
