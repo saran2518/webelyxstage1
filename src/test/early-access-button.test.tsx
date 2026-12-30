@@ -12,7 +12,7 @@ describe("early access coming soon", () => {
     expect(trigger).toBeEnabled();
     trigger.focus();
     fireEvent.click(trigger);
-    expect(screen.getByRole("dialog", { name: "Arriving soon in Bengaluru" })).toBeInTheDocument();
+    expect(screen.getByRole("dialog", { name: "Launching soon in Bengaluru" })).toBeInTheDocument();
     const link = screen.getByRole("link", { name: "Follow @elyxer.co" });
     expect(link).toHaveAttribute("href", social.instagram);
     expect(link).toHaveAttribute("target", "_blank");

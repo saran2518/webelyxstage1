@@ -38,7 +38,7 @@ const EarlyAccessButton = ({ className }: { className?: string }) => {
               <img src={media.brand.icon} alt="" className={styles.icon} />
               <Wordmark variant="dark" className={styles.wordmark} />
             </div>
-            <DialogTitle className={styles.title}>Arriving soon<br />in Bengaluru</DialogTitle>
+            <DialogTitle className={styles.title}>Launching soon<br />in Bengaluru</DialogTitle>
             <DialogDescription className={styles.description}>Follow our Instagram page for updates.</DialogDescription>
             <a className={styles.follow} href={social.instagram} target="_blank" rel="noopener noreferrer">
               <InstagramGlyph size={20} />
