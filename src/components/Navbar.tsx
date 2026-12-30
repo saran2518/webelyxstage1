@@ -40,6 +40,8 @@ const Navbar = () => {
     document.body.style.overflow = "hidden";
     const closeOnDesktop = () => { if (window.innerWidth >= 1200) setMobileOpen(false); };
     const onKey = (event: KeyboardEvent) => {
+      // The portalled popup owns focus and Escape while it is above this menu.
+      if (event.defaultPrevented || document.querySelector('[data-early-access-popup][data-state="open"]')) return;
       if (event.key === "Escape") { setMobileOpen(false); toggleRef.current?.focus(); }
       if (event.key !== "Tab") return;
       const controls = [toggleRef.current, ...Array.from(menuRef.current?.querySelectorAll<HTMLElement>('a[href],button:not([disabled])') ?? [])].filter((item): item is HTMLElement => item !== null);
