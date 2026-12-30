@@ -66,7 +66,7 @@ const Footer = () => (
       </div>
       <div className="footer-bottom">
         <p className="text-center font-sans text-xs opacity-50">
-          © {new Date().getFullYear()} ProApex Innovations Private Limited. Elyxer is a brand of ProApex Innovations.
+          © {new Date().getFullYear()} ProApex Innovations Private Limited. Elyxer™ and the Elyxer logo are trademarks of ProApex Innovations Private Limited.
         </p>
       </div>
     </div>
